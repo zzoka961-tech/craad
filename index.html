@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Google Fonts -->
+   
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+  <link rel="stylesheet" href="./css/styl.css">
+    
+    <title>sdhuwguie</title>
+  </head>
+  <body >
+
+    <h1 class="text-center text-primary mt-2 mb-4">product managment system</h1>
+    <div class="container">
+      <div class="row">
+        <div class="form-floating mb-3">
+  <input type="text" oninput="validateproductInputs(this)" class="form-control" id="productname" placeholder="name@example.com">
+  <div class="alert alert-danger d-none" role="alert">
+  should start withe capital letter and at list 2 characterds
+</div>
+  <label for="productname">product name</label>
+</div>
+        <div class="form-floating mb-3">
+  <input type="number" oninput="validateproductInputs(this)" class="form-control" id="productprice" placeholder="123">
+    <div class="alert alert-danger d-none" role="alert">
+  should start withe capital letter and at list 2 characterds
+</div>
+  <label for="productprice">product price</label>
+</div>
+        <div class="form-floating mb-3">
+  <input type="text" oninput="validateproductInputs(this)" class="form-control" id="productcategory" placeholder="name@example.com">
+    <div class="alert alert-danger d-none" role="alert">
+  should start withe capital letter and at list 2 characterds
+</div>
+  <label for="productcategory">product category</label>
+</div>
+<div class="form-floating">
+  <textarea class="form-control" oninput="validateproductInputs(this)" placeholder="p" id="productDescription"></textarea>
+    <div class="alert alert-danger d-none" role="alert">
+  should start withe capital letter and at list 2 characterds
+</div>
+  <label for="productDescription">product Description</label>
+</div>
+
+        <div class="form-floating mb-3">
+  <input type="file" class="form-control" accept="imag/*" id="productimg" placeholder="name@example.com">
+  <label for="productimg">product imge</label>
+</div>
+
+</div>
+<button id="addbtn" class="btn btn-primary mt-2 ms-auto d-block" disabled onclick="addproduct()">add</button>
+<button id="ubdatebtn" class="btn btn-success d-block ms-auto mt-2 d-none" onclick="ubdateproduct()">ubdate</button>
+      
+    </div>
+    <div class="container">
+      
+        <div class="form-floating my-3">
+  <input oninput=" searchproduct(this.value)" type="search" class="form-control" accept="imag/*" id="productsearch" placeholder="name@example.com">
+  <label for="productsearch">search product name</label>
+</div>
+
+      <table class="table text-center">
+  <thead>
+    <tr>
+      <th scope="col">no.</th>
+      <th scope="col">img</th>
+      <th scope="col">name</th>
+      <th scope="col">price</th>
+      <th scope="col">category</th>
+      <th scope="col">Description</th>
+      <th scope="col">Actions</th>
+    </tr>
+  </thead>
+  <tbody id="010025">
+   
+   
+
+  
+  </tbody>
+</table>
+    </div>
+    
+
+
+   
+    
+  
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+  </body>
+</html>
